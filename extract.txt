@@ -1,0 +1,11 @@
+GA6 Q2 extraction instructions
+
+1. Open the private GA6 chart link from the Railway secret variable. Do not print the URL, query string, cookies, student email, or token in logs.
+2. Poll the question every 30 seconds until the chart opens or the deadline is reached.
+3. Read the interactive chart through its displayed data or hover tooltips. Record the assignment ID, each date code (D01, D02, ...), and the exact whole-dollar revenue. Do not infer missing points or round ambiguous readings.
+4. Confirm that every date shown on the chart is represented exactly once and every value is an integer.
+5. Create report.json with the object shape {"assignment":"ASSIGNMENT-ID","values":{"D01":12345}}.
+6. Commit report.json, README.md, and extract.txt together in one Git commit.
+7. Submit the report.json permalink pinned to that commit and verify the page confirms submission.
+
+The worker refuses to publish or submit if it cannot identify the assignment, the chart values, or the required date codes unambiguously. The signed URL and GitHub token must stay in Railway secret variables; never put them in this public repository.
