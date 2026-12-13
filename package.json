@@ -1,0 +1,1 @@
+{"name":"ga6-night-chart-agent","version":"1.0.0","private":true,"description":"GA6 Q2 chart monitor","main":"src/agent.js","scripts":{"start":"node src/agent.js"},"dependencies":{"playwright":"1.66.0"}}
